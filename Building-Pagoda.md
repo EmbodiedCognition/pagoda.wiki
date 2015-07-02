@@ -19,6 +19,7 @@ Build python bindings for ODE:
 cd opende/bindings/python
 python setup.py build_ext --include-dirs=/path/to/some/local/directory/include --library-dirs=/path/to/some/local/directory/lib
 python setup.py install
+cd ../../../
 ```
 
 Install some dependencies
@@ -28,6 +29,5 @@ pip install c3d pyglet
 
 Then you should be able to run the following and get a graphics window with the animated figure:
 ```bash
-cd ../../../
 python examples/cooper.py
 ```
